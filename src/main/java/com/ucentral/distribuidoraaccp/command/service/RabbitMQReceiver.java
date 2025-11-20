@@ -1,4 +1,4 @@
-package com.ucentral.distribuidoraaccp.service;
+package com.ucentral.distribuidoraaccp.command.service;
 
 import jakarta.annotation.PostConstruct;
 import org.springframework.amqp.rabbit.annotation.RabbitListener;
@@ -7,9 +7,8 @@ import org.springframework.amqp.rabbit.annotation.Queue;
 import org.springframework.amqp.rabbit.annotation.QueueBinding;
 import org.springframework.amqp.core.ExchangeTypes;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
-import com.ucentral.distribuidoraaccp.model.Pedido;
+import com.ucentral.distribuidoraaccp.shared.model.Pedido;
 
 import java.util.ArrayList;
 import java.util.List;

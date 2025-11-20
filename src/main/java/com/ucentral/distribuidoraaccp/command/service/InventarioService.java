@@ -1,7 +1,7 @@
-package com.ucentral.distribuidoraaccp.service;
+package com.ucentral.distribuidoraaccp.command.service;
 
-import com.ucentral.distribuidoraaccp.model.Inventario;
-import com.ucentral.distribuidoraaccp.model.Pedido;
+import com.ucentral.distribuidoraaccp.shared.model.Inventario;
+import com.ucentral.distribuidoraaccp.shared.model.Pedido;
 import org.springframework.stereotype.Service;
 
 import java.util.Map;

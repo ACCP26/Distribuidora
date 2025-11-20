@@ -1,4 +1,4 @@
-package com.ucentral.distribuidoraaccp.config;
+package com.ucentral.distribuidoraaccp.shared.config;
 
 import org.springframework.amqp.core.*;
 import org.springframework.amqp.rabbit.connection.ConnectionFactory;

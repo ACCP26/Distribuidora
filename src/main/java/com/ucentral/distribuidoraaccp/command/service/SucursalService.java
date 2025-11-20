@@ -1,6 +1,6 @@
-package com.ucentral.distribuidoraaccp.service;
+package com.ucentral.distribuidoraaccp.command.service;
 
-import com.ucentral.distribuidoraaccp.model.Sucursal;
+import com.ucentral.distribuidoraaccp.shared.model.Sucursal;
 import org.springframework.stereotype.Service;
 import jakarta.annotation.PostConstruct;
 import java.util.*;

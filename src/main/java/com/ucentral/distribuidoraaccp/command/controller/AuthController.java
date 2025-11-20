@@ -1,4 +1,4 @@
-package com.ucentral.distribuidoraaccp.controller;
+package com.ucentral.distribuidoraaccp.command.controller;
 
 import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Controller;

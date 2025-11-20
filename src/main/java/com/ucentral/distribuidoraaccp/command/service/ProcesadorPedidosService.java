@@ -1,6 +1,6 @@
-package com.ucentral.distribuidoraaccp.service;
+package com.ucentral.distribuidoraaccp.command.service;
 
-import com.ucentral.distribuidoraaccp.model.Pedido;
+import com.ucentral.distribuidoraaccp.shared.model.Pedido;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

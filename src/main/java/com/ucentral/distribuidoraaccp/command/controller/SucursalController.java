@@ -1,20 +1,16 @@
-package com.ucentral.distribuidoraaccp.controller;
+package com.ucentral.distribuidoraaccp.command.controller;
 
-import com.ucentral.distribuidoraaccp.service.ProcesadorPedidosService;
-import com.ucentral.distribuidoraaccp.service.RabbitMQReceiver;
+import com.ucentral.distribuidoraaccp.command.service.ProcesadorPedidosService;
+import com.ucentral.distribuidoraaccp.command.service.RabbitMQReceiver;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.access.AccessDeniedException;
 import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
-import com.ucentral.distribuidoraaccp.model.Pedido;
-import com.ucentral.distribuidoraaccp.model.Sucursal;
-import com.ucentral.distribuidoraaccp.service.RabbitMQSender;
-import com.ucentral.distribuidoraaccp.service.SucursalService;
-import jakarta.annotation.PostConstruct;
-import java.util.*;
-import java.util.concurrent.ConcurrentHashMap;
+import com.ucentral.distribuidoraaccp.shared.model.Pedido;
+import com.ucentral.distribuidoraaccp.command.service.RabbitMQSender;
+import com.ucentral.distribuidoraaccp.command.service.SucursalService;
 
 @Controller
 public class SucursalController {

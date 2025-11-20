@@ -1,4 +1,4 @@
-package com.ucentral.distribuidoraaccp.model;
+package com.ucentral.distribuidoraaccp.shared.model;
 
 public class Sucursal {
     private String id;

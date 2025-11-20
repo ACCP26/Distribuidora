@@ -1,10 +1,10 @@
-package com.ucentral.distribuidoraaccp.service;
+package com.ucentral.distribuidoraaccp.command.service;
 
 import org.springframework.amqp.core.AmqpTemplate;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
-import com.ucentral.distribuidoraaccp.model.Pedido;
+import com.ucentral.distribuidoraaccp.shared.model.Pedido;
 
 @Service
 public class RabbitMQSender {
